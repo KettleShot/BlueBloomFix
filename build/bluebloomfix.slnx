@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Solution>
+	<Configurations>
+		<BuildType Name="Debug"/>
+		<BuildType Name="Release"/>
+		<BuildType Name="MinSizeRel"/>
+		<BuildType Name="RelWithDebInfo"/>
+		<Platform Name="x64"/>
+	</Configurations>
+	<Project Path="ALL_BUILD.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="4a50c7e0-850e-3f3e-997b-a7dcd045fd97" DefaultStartup="true">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="bluebloomfix.vcxproj"/>
+		<BuildDependency Project="_deps/swml-build/swml_lookup.vcxproj"/>
+		<BuildDependency Project="_deps/swml-build/swml_modsdk.vcxproj"/>
+		<BuildDependency Project="_deps/swml-build/swml_port.vcxproj"/>
+		<Build Solution="Debug|*" Project="false"/>
+		<Build Solution="Release|*" Project="false"/>
+		<Build Solution="MinSizeRel|*" Project="false"/>
+		<Build Solution="RelWithDebInfo|*" Project="false"/>
+	</Project>
+	<Project Path="ZERO_CHECK.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="309c1842-a54b-3f81-abe6-641f87b82d67"/>
+	<Project Path="bluebloomfix.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="8c81478a-a735-3923-980c-26f61e1d7087">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="_deps/swml-build/swml_lookup.vcxproj"/>
+		<BuildDependency Project="_deps/swml-build/swml_modsdk.vcxproj"/>
+		<BuildDependency Project="_deps/swml-build/swml_port.vcxproj"/>
+	</Project>
+	<Project Path="_deps/swml-build/swml_lookup.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="15e12ee3-9089-335b-acde-c420da15943f">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="_deps/swml-build/swml_modsdk.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="2d484f07-9952-3a11-bdf1-3ddd39900315">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="_deps/swml-build/swml_port.vcxproj"/>
+	</Project>
+	<Project Path="_deps/swml-build/swml_port.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="66cb31fe-5f69-3c1f-ba4b-edcc51bb1606">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+</Solution>

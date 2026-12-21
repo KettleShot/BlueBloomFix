@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\larzh\Desktop\SWML Modding\Bloom Fix\build\_deps\swml-subbuild\CMakeFiles\8f7fd50ea188020459f88c66e79c90c5\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{A2FCDCB1-EBB9-3282-B00C-1CB098185B05}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

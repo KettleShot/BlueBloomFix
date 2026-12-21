@@ -1,0 +1,10 @@
+^C:\USERS\LARZH\DESKTOP\SWML MODDING\BLOOM FIX\BUILD\_DEPS\SWML-SRC\SDK\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/larzh/Desktop/SWML Modding/Bloom Fix" "-BC:/Users/larzh/Desktop/SWML Modding/Bloom Fix/build" --check-stamp-file "C:/Users/larzh/Desktop/SWML Modding/Bloom Fix/build/_deps/swml-build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

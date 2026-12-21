@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\larzh\Desktop\SWML Modding\Bloom Fix\build\_deps\swml-subbuild\CMakeFiles\e6b4a59fca83aca40e89b548cb16b828\swml-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\larzh\Desktop\SWML Modding\Bloom Fix\build\_deps\swml-subbuild\CMakeFiles\e6b4a59fca83aca40e89b548cb16b828\swml-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\larzh\Desktop\SWML Modding\Bloom Fix\build\_deps\swml-subbuild\CMakeFiles\e6b4a59fca83aca40e89b548cb16b828\swml-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\larzh\Desktop\SWML Modding\Bloom Fix\build\_deps\swml-subbuild\CMakeFiles\e6b4a59fca83aca40e89b548cb16b828\swml-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\larzh\Desktop\SWML Modding\Bloom Fix\build\_deps\swml-subbuild\CMakeFiles\e6b4a59fca83aca40e89b548cb16b828\swml-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\larzh\Desktop\SWML Modding\Bloom Fix\build\_deps\swml-subbuild\CMakeFiles\e6b4a59fca83aca40e89b548cb16b828\swml-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\larzh\Desktop\SWML Modding\Bloom Fix\build\_deps\swml-subbuild\CMakeFiles\e6b4a59fca83aca40e89b548cb16b828\swml-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\larzh\Desktop\SWML Modding\Bloom Fix\build\_deps\swml-subbuild\CMakeFiles\e6b4a59fca83aca40e89b548cb16b828\swml-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\larzh\Desktop\SWML Modding\Bloom Fix\build\_deps\swml-subbuild\CMakeFiles\2f721e247cc6c0274106a7536fbf8b59\swml-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\larzh\Desktop\SWML Modding\Bloom Fix\build\_deps\swml-subbuild\CMakeFiles\8f7fd50ea188020459f88c66e79c90c5\swml-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\larzh\Desktop\SWML Modding\Bloom Fix\build\_deps\swml-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\larzh\Desktop\SWML Modding\Bloom Fix\build\_deps\swml-subbuild\CMakeFiles\swml-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{A2FCDCB1-EBB9-3282-B00C-1CB098185B05}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

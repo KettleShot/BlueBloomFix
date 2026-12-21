@@ -1,0 +1,3 @@
+C:/Users/larzh/Desktop/SWML Modding/Bloom Fix/build/_deps/swml-subbuild/CMakeFiles/swml-populate.dir
+C:/Users/larzh/Desktop/SWML Modding/Bloom Fix/build/_deps/swml-subbuild/CMakeFiles/ALL_BUILD.dir
+C:/Users/larzh/Desktop/SWML Modding/Bloom Fix/build/_deps/swml-subbuild/CMakeFiles/ZERO_CHECK.dir

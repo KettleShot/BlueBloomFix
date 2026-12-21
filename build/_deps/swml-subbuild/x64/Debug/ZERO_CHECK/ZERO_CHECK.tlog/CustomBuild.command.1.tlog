@@ -1,0 +1,10 @@
+^C:\USERS\LARZH\DESKTOP\SWML MODDING\BLOOM FIX\BUILD\_DEPS\SWML-SUBBUILD\CMAKEFILES\8F7FD50EA188020459F88C66E79C90C5\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/larzh/Desktop/SWML Modding/Bloom Fix/build/_deps/swml-subbuild" "-BC:/Users/larzh/Desktop/SWML Modding/Bloom Fix/build/_deps/swml-subbuild" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/larzh/Desktop/SWML Modding/Bloom Fix/build/_deps/swml-subbuild/swml-populate.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
