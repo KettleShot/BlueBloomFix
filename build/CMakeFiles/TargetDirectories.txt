@@ -1,7 +1,0 @@
-C:/Users/larzh/Desktop/SWML Modding/Bloom Fix/build/CMakeFiles/bluebloomfix.dir
-C:/Users/larzh/Desktop/SWML Modding/Bloom Fix/build/CMakeFiles/ALL_BUILD.dir
-C:/Users/larzh/Desktop/SWML Modding/Bloom Fix/build/CMakeFiles/ZERO_CHECK.dir
-C:/Users/larzh/Desktop/SWML Modding/Bloom Fix/build/_deps/swml-build/CMakeFiles/swml_lookup.dir
-C:/Users/larzh/Desktop/SWML Modding/Bloom Fix/build/_deps/swml-build/CMakeFiles/swml_port.dir
-C:/Users/larzh/Desktop/SWML Modding/Bloom Fix/build/_deps/swml-build/CMakeFiles/swml_modsdk.dir
-C:/Users/larzh/Desktop/SWML Modding/Bloom Fix/build/_deps/swml-build/CMakeFiles/ALL_BUILD.dir

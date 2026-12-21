@@ -51,3 +51,7 @@ Located in:
 ## Author
 
 KettleShot
+
+## Sidenotes
+1. I dislike git, however this is because im new to programming in general.
+2. if you find any bugs I can be found in the SWML discord server.
