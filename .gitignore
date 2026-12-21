@@ -2,6 +2,8 @@ build/
 *.dll
 *.pdb
 *.obj
+*.lib
+*.exp
 settings.ini
 status.ini
 __pycache__/
