@@ -19,6 +19,10 @@ changed in any way. No desyncs, no conflicts.
 
 ## Installation
 
+1. Click install on this mod page in the community mods tab.
+
+**OR**
+
 1. Open the SWML window
 2. Click **Add mod...**
 3. Select `bluebloomfix.zip`
