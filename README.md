@@ -40,7 +40,7 @@ Disable the mod in SWML **before** removing it — this automatically restores y
 original vanilla shader. If you remove it while still enabled, manually rename:
 
 ```
-VanillaOriginalbloom_filter.glslf  →  bloom_filter.glslf
+Vanillabloom_filter.glslf  →  bloom_filter.glslf
 ```
 
 Located in:

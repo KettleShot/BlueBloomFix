@@ -4,9 +4,8 @@
     {
       "id": "enabled",
       "type": "bool",
-      "authority":"local",
       "default": true,
-      "description": "Swaps in the fixed bloom shader. Disable to restore the vanilla shader. Takes effect on next game start."
+      "description": "Swaps in the fixed bloom shader. Turn off to restore the vanilla shader (takes effect on next launch)."
     }
   ]
 }
